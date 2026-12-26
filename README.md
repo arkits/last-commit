@@ -14,3 +14,7 @@ It reads GitHub through the [GitHub CLI](https://cli.github.com), so sign in onc
 
 Needs macOS 14.4 or later. Commits only count once they're pushed. Commits on non-default
 branches are found through your recent GitHub activity, so very old ones may be missing.
+
+## License
+
+[MIT](LICENSE)

@@ -3,6 +3,7 @@ name = "last-commit"
 version = "0.1.0"
 edition = "2024"
 description = "macOS menu bar app showing your latest GitHub commits"
+license = "MIT"
 
 [dependencies]
 block2 = "0.6"
